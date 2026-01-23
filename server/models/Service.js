@@ -5,12 +5,15 @@ const serviceSchema = new mongoose.Schema({
     type: String,
     required: true
   },
-  description: {
-    type: String
-  },
+  description: String,
   price: {
     type: Number,
     required: true
+  },
+  maxBookingsPerDay: {
+    type: Number,
+    required: true,
+    default: 1
   }
 }, {
   timestamps: true
